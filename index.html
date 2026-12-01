@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="az">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ingilis dili dərsləri</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#0f1b3d; --bg:#eef2fb; --card:#fff; --blue:#2f4bff; --yellow:#ffd23f;
+  --green:#1f9d6b; --red:#d64545; --line:#d5dcef;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.05rem/1.6 "Bricolage Grotesque",system-ui,sans-serif}
+.wrap{max-width:860px;margin:0 auto;padding:0 20px}
+h1{font-size:clamp(2rem,6vw,3.4rem);line-height:1.05;margin:0 0 12px;font-weight:800;letter-spacing:-.02em}
+h2{font-size:1.5rem;margin:40px 0 14px}
+.hero{padding:56px 0 36px;background:
+  repeating-linear-gradient(transparent 0 35px,var(--line) 35px 36px),var(--card);
+  border-bottom:4px solid var(--yellow)}
+.lead{max-width:46ch;margin:0 0 22px}
+.name{display:grid;gap:4px;max-width:280px;font-weight:600}
+input{font:inherit;padding:10px 14px;border:2px solid var(--ink);border-radius:10px;background:#fff;color:var(--ink)}
+input:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+details{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 16px;margin-bottom:10px}
+summary{cursor:pointer;font-weight:600}
+details p{margin:10px 0 0}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.game{font:inherit;text-align:left;cursor:pointer;padding:18px;border-radius:14px;border:2px solid var(--ink);background:var(--card);color:var(--ink);display:grid;gap:4px;transition:transform .12s}
+.game b{font-size:1.2rem}.game span{font-size:.95rem;opacity:.75}
+.game:hover{transform:translateY(-2px);background:var(--yellow)}
+.stage{margin-top:16px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;min-height:220px;text-align:center}
+.meta{opacity:.7;margin:0 0 8px;font-size:.95rem}
+.big{font-size:2.4rem;margin:8px 0 18px}
+.letters{letter-spacing:.2em}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.opt,.btn,.tab{font:inherit;cursor:pointer;padding:12px;border-radius:10px;border:2px solid var(--ink);background:#fff;color:var(--ink)}
+.btn{background:var(--blue);color:#fff;border-color:var(--blue);margin-left:6px}
+.opt.ok,.card.ok{background:var(--green);color:#fff;border-color:var(--green)}
+.opt.no{background:var(--red);color:#fff;border-color:var(--red)}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.card{font:inherit;min-height:64px;border-radius:10px;border:2px solid var(--ink);background:#fff;color:var(--ink);cursor:pointer;padding:4px}
+.card.down{background:var(--blue);color:transparent;border-color:var(--blue)}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
+.tab.on{background:var(--ink);color:#fff}
+.board{list-style:none;margin:0;padding:0;background:var(--card);border:1px solid var(--line);border-radius:14px}
+.board li{display:flex;justify-content:space-between;padding:10px 16px;border-bottom:1px solid var(--line)}
+.board li:last-child{border-bottom:0}
+footer{padding:40px 20px}
+@media (max-width:520px){.opts{grid-template-columns:1fr}.grid{grid-template-columns:repeat(3,1fr)}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <h1>İngilis dilini oynayaraq öyrən</h1>
+    <p class="lead">Qısa dərslər, söz oyunları və reytinq cədvəli. Adını yaz və başla.</p>
+    <label class="name">
+      <span>Adın</span>
+      <input id="name" maxlength="24" autocomplete="nickname" placeholder="məs. Aysel">
+    </label>
+  </div>
+</header>
+
+<main class="wrap">
+  <section id="lessons">
+    <h2>Dərslər</h2>
+    <details open>
+      <summary>Salamlaşma</summary>
+      <p><b>Hello</b> – Salam &nbsp; <b>Good morning</b> – Sabahın xeyir &nbsp; <b>How are you?</b> – Necəsən? &nbsp; <b>I'm fine, thanks.</b> – Yaxşıyam, sağ ol.</p>
+    </details>
+    <details>
+      <summary>To be: am / is / are</summary>
+      <p>I <b>am</b> a student. He/She/It <b>is</b> at home. We/You/They <b>are</b> friends.<br>Sual: <b>Are</b> you ready? Inkar: She <b>is not</b> (isn't) here.</p>
+    </details>
+    <details>
+      <summary>Present Simple</summary>
+      <p>Hər gün təkrarlanan işlər: I <b>work</b> every day. He/She/It üçün feilə <b>-s</b> artır: She <b>works</b>.<br>Sual: <b>Do</b> you work? Inkar: He <b>doesn't</b> work.</p>
+    </details>
+  </section>
+
+  <section id="games">
+    <h2>Oyunlar</h2>
+    <div class="cards">
+      <button class="game" onclick="startGame('quiz')"><b>Söz testi</b><span>İngilis sözünün tərcüməsini seç</span></button>
+      <button class="game" onclick="startGame('scramble')"><b>Hərfləri düz</b><span>Qarışıq hərflərdən sözü tap</span></button>
+      <button class="game" onclick="startGame('match')"><b>Cüt tap</b><span>Söz və tərcüməsini birləşdir</span></button>
+    </div>
+    <div id="stage" class="stage"><p class="meta">Oyun seç və başla.</p></div>
+  </section>
+
+  <section id="leaders">
+    <h2>Reytinq</h2>
+    <div class="tabs">
+      <button class="tab on" data-g="quiz">Söz testi</button>
+      <button class="tab" data-g="scramble">Hərfləri düz</button>
+      <button class="tab" data-g="match">Cüt tap</button>
+    </div>
+    <ul id="board" class="board"></ul>
+  </section>
+</main>
+
+<footer class="wrap"><p class="meta">© Ingilis dili dərsləri</p></footer>
+<script>
+const API = '/.netlify/functions/scores';
+const WORDS = [["apple","alma"],["book","kitab"],["water","su"],["house","ev"],["friend","dost"],["school","məktəb"],["teacher","müəllim"],["family","ailə"],["city","şəhər"],["road","yol"],["bread","çörək"],["window","pəncərə"],["morning","səhər"],["night","gecə"],["happy","xoşbəxt"],["big","böyük"],["small","kiçik"],["fast","sürətli"],["red","qırmızı"],["green","yaşıl"],["dog","it"],["cat","pişik"],["sun","günəş"],["moon","ay"],["table","stol"],["door","qapı"],["market","bazar"],["train","qatar"],["music","musiqi"],["story","hekayə"]];
+
+const $ = (s) => document.querySelector(s);
+const shuffle = (a) => [...a].sort(() => Math.random() - 0.5);
+const pick = (a, n) => shuffle(a).slice(0, n);
+const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;' }[c]));
+const stage = $('#stage');
+
+let player = '';
+try { player = localStorage.getItem('player') || ''; } catch {}
+$('#name').value = player;
+$('#name').addEventListener('input', (e) => {
+  player = e.target.value.trim();
+  try { localStorage.setItem('player', player); } catch {}
+});
+
+function quiz() {
+  const qs = pick(WORDS, 10);
+  let i = 0, s = 0;
+  const step = () => {
+    if (i === qs.length) return finish('quiz', s, qs.length * 10);
+    const [en, az] = qs[i];
+    const opts = shuffle([az, ...pick(WORDS.filter((w) => w[1] !== az), 3).map((w) => w[1])]);
+    stage.innerHTML = `<p class="meta">${i + 1} / ${qs.length}</p><h3 class="big">${en}</h3>
+      <div class="opts">${opts.map((o) => `<button class="opt">${o}</button>`).join('')}</div>`;
+    stage.querySelectorAll('.opt').forEach((b) => (b.onclick = () => {
+      const ok = b.textContent === az;
+      if (ok) s += 10;
+      b.classList.add(ok ? 'ok' : 'no');
+      stage.querySelectorAll('.opt').forEach((x) => { x.disabled = true; if (x.textContent === az) x.classList.add('ok'); });
+      setTimeout(() => { i++; step(); }, ok ? 500 : 1100);
+    }));
+  };
+  step();
+}
+
+function scramble() {
+  const qs = pick(WORDS, 8);
+  let i = 0, s = 0;
+  const step = () => {
+    if (i === qs.length) return finish('scramble', s, qs.length * 10);
+    const [en, az] = qs[i];
+    let sc = en;
+    while (sc === en) sc = shuffle(en.split('')).join('');
+    stage.innerHTML = `<p class="meta">${i + 1} / ${qs.length} · mənası: ${az}</p><h3 class="big letters">${sc}</h3>
+      <input id="ans" autocomplete="off" autocapitalize="off" placeholder="Sözü düz yaz">
+      <button class="btn" id="go">Yoxla</button><p id="fb" class="meta"></p>`;
+    const a = $('#ans'); a.focus();
+    const check = () => {
+      const ok = a.value.trim().toLowerCase() === en;
+      if (ok) s += 10;
+      $('#fb').textContent = ok ? 'Düzdür!' : 'Düzgün cavab: ' + en;
+      $('#go').disabled = true;
+      setTimeout(() => { i++; step(); }, ok ? 500 : 1300);
+    };
+    $('#go').onclick = check;
+    a.onkeydown = (e) => { if (e.key === 'Enter' && !$('#go').disabled) check(); };
+  };
+  step();
+}
+
+function match() {
+  const ps = pick(WORDS, 6);
+  const cards = shuffle(ps.flatMap(([en, az]) => [{ t: en, k: en }, { t: az, k: en }]));
+  let open = [], moves = 0, found = 0, lock = false;
+  stage.innerHTML = `<p class="meta" id="mv">Gediş: 0</p>
+    <div class="grid">${cards.map((c, n) => `<button class="card down" data-n="${n}">${c.t}</button>`).join('')}</div>`;
+  stage.querySelectorAll('.card').forEach((b) => (b.onclick = () => {
+    if (lock || !b.classList.contains('down')) return;
+    b.classList.remove('down');
+    open.push(b);
+    if (open.length < 2) return;
+    moves++;
+    $('#mv').textContent = 'Gediş: ' + moves;
+    const [x, y] = open; open = [];
+    if (cards[x.dataset.n].k === cards[y.dataset.n].k) {
+      x.classList.add('ok'); y.classList.add('ok');
+      if (++found === 6) setTimeout(() => finish('match', Math.max(0, 100 - (moves - 6) * 8), 100), 500);
+    } else {
+      lock = true;
+      setTimeout(() => { x.classList.add('down'); y.classList.add('down'); lock = false; }, 800);
+    }
+  }));
+}
+
+const GAMES = { quiz, scramble, match };
+function startGame(g) {
+  GAMES[g]();
+  stage.scrollIntoView({ behavior: 'smooth', block: 'center' });
+}
+
+async function finish(game, s, max) {
+  stage.innerHTML = `<h3 class="big">${s} / ${max}</h3>
+    <p class="meta">${esc(player || 'Qonaq')}, nəticən reytinqə göndərilir.</p>
+    <button class="btn" onclick="startGame('${game}')">Yenidən oyna</button>`;
+  try {
+    await fetch(API, { method: 'POST', headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ player: player || 'Qonaq', game, score: s }) });
+  } catch {}
+  board(game);
+}
+
+async function board(game) {
+  document.querySelectorAll('.tab').forEach((t) => t.classList.toggle('on', t.dataset.g === game));
+  const ul = $('#board');
+  ul.innerHTML = '<li>Yüklənir...</li>';
+  try {
+    const r = await fetch(API + '?game=' + game);
+    if (!r.ok) throw new Error();
+    const rows = await r.json();
+    ul.innerHTML = rows.length
+      ? rows.map((x) => `<li><span>${esc(x.player)}</span><b>${x.score}</b></li>`).join('')
+      : '<li>Hələ nəticə yoxdur. İlk sən ol!</li>';
+  } catch {
+    ul.innerHTML = '<li>Reytinq üçün verilənlər bazası hələ qoşulmayıb.</li>';
+  }
+}
+
+document.querySelectorAll('.tab').forEach((t) => (t.onclick = () => board(t.dataset.g)));
+board('quiz');
+</script>
+</body>
+</html>
